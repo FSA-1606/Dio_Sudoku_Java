@@ -1,0 +1,11 @@
+# Ignorar arquivos compilados do Java
+*.class
+
+# Ignorar pastas de IDEs (caso use VS Code, Eclipse ou IntelliJ)
+.classpath
+.project
+.settings/
+.idea/
+*.iml
+out/
+bin/
